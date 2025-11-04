@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajedrez - Juega contra la IA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>♚ Ajedrez ♔</h1>
+        <p class="subtitle">Juega contra la IA - Selecciona tu nivel de dificultad</p>
+    </header>
+
+    <div class="container">
+        <div class="game-controls">
+            <div class="difficulty-selector">
+                <h2>Nivel de Dificultad</h2>
+                <div class="difficulty-options">
+                    <button class="difficulty-btn active" data-level="easy">
+                        <span class="difficulty-icon">♙</span>
+                        <span>Fácil - Principiante</span>
+                    </button>
+                    <button class="difficulty-btn" data-level="normal">
+                        <span class="difficulty-icon">♘</span>
+                        <span>Normal - Intermedio</span>
+                    </button>
+                    <button class="difficulty-btn" data-level="hard">
+                        <span class="difficulty-icon">♕</span>
+                        <span>Difícil - Experto</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="game-info">
+                <h2>Información del Juego</h2>
+                <div class="info-item">
+                    <span class="info-label">Turno actual:</span>
+                    <span class="info-value" id="current-turn">Blancas (Tú)</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Dificultad:</span>
+                    <span class="info-value" id="current-difficulty">Fácil</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Movimientos:</span>
+                    <span class="info-value" id="move-count">0</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Estado:</span>
+                    <span class="info-value" id="game-status">En curso</span>
+                </div>
+            </div>
+
+            <div class="game-actions">
+                <button class="action-btn" id="undo-btn">Deshacer movimiento</button>
+                <button class="action-btn" id="hint-btn">Solicitar pista</button>
+                <button class="action-btn reset" id="reset-btn">Reiniciar juego</button>
+            </div>
+        </div>
+
+        <div class="chess-board-container">
+            <div class="vertical-coordinates">
+                <div class="vertical-coordinate">8</div>
+                <div class="vertical-coordinate">7</div>
+                <div class="vertical-coordinate">6</div>
+                <div class="vertical-coordinate">5</div>
+                <div class="vertical-coordinate">4</div>
+                <div class="vertical-coordinate">3</div>
+                <div class="vertical-coordinate">2</div>
+                <div class="vertical-coordinate">1</div>
+            </div>
+            
+            <div class="chess-board" id="chess-board">
+                <!-- El tablero se genera con JavaScript -->
+            </div>
+            
+            <div class="coordinates">
+                <div class="coordinate">a</div>
+                <div class="coordinate">b</div>
+                <div class="coordinate">c</div>
+                <div class="coordinate">d</div>
+                <div class="coordinate">e</div>
+                <div class="coordinate">f</div>
+                <div class="coordinate">g</div>
+                <div class="coordinate">h</div>
+            </div>
+            
+            <div class="captured-pieces">
+                <div class="captured-white" id="captured-white">
+                    <!-- Piezas capturadas blancas -->
+                </div>
+                <div class="captured-black" id="captured-black">
+                    <!-- Piezas capturadas negras -->
+                </div>
+            </div>
+            
+            <div class="status-message" id="status-message">
+                ¡Selecciona una pieza para comenzar!
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
